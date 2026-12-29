@@ -32,6 +32,11 @@
  *
  * SPDX-License-Identifier: AGPL-3.0-only
  */
+
+/*
+ * SPDX-FileCopyrightText: Euro-Office contributors
+ * Modified by Euro-Office contributors, see MODIFICATIONS.txt
+ */
 /**
  *    LanguageInfo.js
  *
@@ -444,12 +449,27 @@ Common.util.LanguageInfo = new(function() {
         0x0433 : ["ven-ZA", "South Africa", "South Africa"]
     };
 
+    // Languages of texts that are not in the list, like en-DK
+    var getOtherLanguage = function(code) {
+        var name = window.Asc && Asc.asc_getLanguageName && Asc.asc_getLanguageName(code);
+        if (!name) return null;
+
+        var getDisplayName = function(locale) {
+            try {
+                return new Intl.DisplayNames([locale], {type: 'language', languageDisplay: 'standard'}).of(name);
+            } catch (e) { // not a name of a language, like x-none
+                return name;
+            }
+        };
+        return [name, getDisplayName(name), getDisplayName('en')];
+    };
+
     var getLocalLanguageName = function(code) {
-        return localLanguageName[code] || ['', code];
+        return localLanguageName[code] || getOtherLanguage(code) || ['', code];
     };
 
     var getLocalLanguageDisplayName = function(code) {
-        var lang = localLanguageName[code];
+        var lang = localLanguageName[code] || getOtherLanguage(code);
         if(lang) {
             var nativeName = lang[1];
             var englishName = lang[2];
