@@ -3083,5 +3083,9 @@
   "PDFE.Views.Toolbar.tipCommentNext": "Al comentario siguiente",
   "PDFE.Views.Toolbar.tipCommentPrev": "Al comentario anterior",
   "PDFE.Views.Toolbar.txtCommentNext": "Siguiente comentario",
-  "PDFE.Views.Toolbar.txtCommentPrev": "Anterior comentario"
+  "PDFE.Views.Toolbar.txtCommentPrev": "Anterior comentario",
+  "Common.Controllers.Desktop.txtAutoSaveFile": "Guardar el archivo automáticamente cada",
+  "Common.Controllers.Desktop.txtAutoSaveFileMinutes": "minutos",
+  "Common.Controllers.Desktop.tipAutoSaveFile": "Guarda el archivo en su ubicación actual, como con Ctrl+S. Solo para archivos de Office (docx, xlsx, pptx) y PDF; un archivo nuevo debe guardarse una vez primero.",
+  "Common.Translation.tipFileLockedBy": "El documento está bloqueado para su edición por %1. Puede hacer cambios y guardarlo como copia local más tarde."
 }

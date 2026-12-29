@@ -4380,5 +4380,9 @@
   "DE.Views.Toolbar.tipSmartPicker": "Recogedor Inteligente",
   "DE.Views.ViewTab.textPageless": "Página ausente",
   "DE.Views.ViewTab.tipPageless": "Muestra el documento como una hoja continua",
-  "Common.Views.MacrosDialog.tipMacrosDelete": "Eliminar macros"
+  "Common.Views.MacrosDialog.tipMacrosDelete": "Eliminar macros",
+  "Common.Controllers.Desktop.txtAutoSaveFile": "Guardar el archivo automáticamente cada",
+  "Common.Controllers.Desktop.txtAutoSaveFileMinutes": "minutos",
+  "Common.Controllers.Desktop.tipAutoSaveFile": "Guarda el archivo en su ubicación actual, como con Ctrl+S. Solo para archivos de Office (docx, xlsx, pptx) y PDF; un archivo nuevo debe guardarse una vez primero.",
+  "Common.Translation.tipFileLockedBy": "El documento está bloqueado para su edición por %1. Puede hacer cambios y guardarlo como copia local más tarde."
 }
