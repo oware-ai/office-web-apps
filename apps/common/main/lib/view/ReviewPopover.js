@@ -32,6 +32,11 @@
  *
  * SPDX-License-Identifier: AGPL-3.0-only
  */
+
+/*
+ * SPDX-FileCopyrightText: Euro-Office contributors
+ * Modified by Euro-Office contributors, see MODIFICATIONS.txt
+ */
 /**
  *  ReviewPopover.js
  *
@@ -50,6 +55,7 @@ define([
     'text!common/main/lib/template/CommentsPopover.template',
     'text!common/main/lib/template/ReviewChangesPopover.template',
     'common/main/lib/util/utils',
+    'common/main/lib/util/commentActions',
     'common/main/lib/component/Button',
     'common/main/lib/component/ComboBox',
     'common/main/lib/component/DataView',
@@ -306,7 +312,7 @@ define([
                         btns.each(function (idx, item) {
                             arr.push($(item).data('bs.tooltip').tip());
                         });
-                        view.tipsArray = arr;
+                        view.tipsArray = arr.concat(Common.UI.CommentActions.addTooltips($(view.el)));
                         this.autoHeightTextBox();
                     };
 
@@ -346,6 +352,12 @@ define([
 
                                 if(!record.get('fullInfoInHint'))
                                     return;
+                            }
+
+                            var action = Common.UI.CommentActions.getClicked(btn);
+                            if (action) {
+                                me.fireEvent('comment:action', [commentId, action]);
+                                return;
                             }
 
                             if (btn.hasClass('btn-edit-common')) {

@@ -32,6 +32,11 @@
  *
  * SPDX-License-Identifier: AGPL-3.0-only
  */
+
+/*
+ * SPDX-FileCopyrightText: Euro-Office contributors
+ * Modified by Euro-Office contributors, see MODIFICATIONS.txt
+ */
 /**
  *  Comments.js
  *
@@ -50,6 +55,7 @@ define([
     'text!common/main/lib/template/Comments.template',
     'text!common/main/lib/template/CommentsPanel.template',
     'common/main/lib/util/utils',
+    'common/main/lib/util/commentActions',
     'common/main/lib/component/Button',
     'common/main/lib/component/ComboBox',
     'common/main/lib/component/DataView',
@@ -212,6 +218,12 @@ define([
                 showReplyBox = record.get('showReply');
                 commentId = record.get('uid');
                 replyId =  btn.attr('data-value');
+
+                var action = Common.UI.CommentActions.getClicked(btn);
+                if (action) {
+                    me.fireEvent('comment:action', [commentId, action]);
+                    return;
+                }
 
                 if (btn.hasClass('btn-edit-common')) {
                     me.fireEvent('comment:show', [commentId, false]);
@@ -557,7 +569,7 @@ define([
                     btns.each(function(idx, item){
                         arr.push($(item).data('bs.tooltip').tip());
                     });
-                    view.tipsArray = arr;
+                    view.tipsArray = arr.concat(Common.UI.CommentActions.addTooltips($(view.el)));
                 };
 
                 this.commentsView.on({

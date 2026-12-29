@@ -3,7 +3,7 @@
 
         <!-- comment block -->
 
-        <div class="user-info">
+        <div class="user-info"<%= Common.UI.CommentActions.getSpace() %>>
             <div class="color"
                 <% if (avatar) { %>
                     style="background-image: url(<%=avatar%>); <% if (usercolor!==null) { %> border-color:<%=usercolor%>; border-style:solid;<% }%>" 
@@ -91,7 +91,9 @@
         <!-- edit buttons -->
 
         <% if (!editText && !lock) { %>
+            <%= Common.UI.CommentActions.getLabelsHtml() %>
             <div class="edit-ct">
+                <%= Common.UI.CommentActions.getButtonsHtml() %>
                 <% if (!scope.viewmode) { %>
                     <% if (editable) { %>
                         <div class="btn-edit-common img-commonctrl"></div>
