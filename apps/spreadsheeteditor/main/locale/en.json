@@ -1534,6 +1534,7 @@
   "SSE.Controllers.Main.errorBadImageUrl": "Image URL is incorrect",
   "SSE.Controllers.Main.errorCalculatedItemInPageField": "The item cannot be added or modified. PivotTable report has this field in Filters.",
   "SSE.Controllers.Main.errorCannotPasteImg": "We can't paste this image from the Clipboard, but you can save it to your device and \ninsert it from there, or you can copy the image without text and paste it into the spreadsheet.",
+  "SSE.Controllers.Main.errorCannotUndoChangedByOthers": "This step can't be undone or redone, because someone else has changed the same place since. Nothing was changed.",
   "SSE.Controllers.Main.errorCannotUngroup": "Cannot ungroup. To start an outline, select the detail rows or columns and group them.",
   "SSE.Controllers.Main.errorCannotUseCommandProtectedSheet": "You cannot use this command on a protected sheet. To use this command, unprotect the sheet.<br>You might be requested to enter a password.",
   "SSE.Controllers.Main.errorChangeArray": "You cannot change part of an array.",

@@ -269,6 +269,7 @@
     "errorAutoFilterHiddenRange": "The operation cannot be performed because the area contains filtered cells.<br>Please, unhide the filtered elements and try again.",
     "errorBadImageUrl": "Image URL is incorrect",
     "errorCannotUngroup": "Cannot ungroup. To start an outline, select the detail rows or columns and group them.",
+    "errorCannotUndoChangedByOthers": "This step can't be undone or redone, because someone else has changed the same place since. Nothing was changed.",
     "errorCannotUseCommandProtectedSheet": "You cannot use this command on a protected sheet. To use this command, unprotect the sheet.<br>You might be requested to enter a password.",
     "errorChangeArray": "You cannot change part of an array.",
     "errorChangeFilteredRange": "This will change a filtered range on your sheet.<br>To complete this task, please remove AutoFilters.",

@@ -269,6 +269,7 @@
     "errorAutoFilterHiddenRange": "Handlingen kan ikke udføres, fordi området indeholder filtrerede celler.<br>Vis de filtrerede elementer, og prøv igen.",
     "errorBadImageUrl": "Billed-URL er forkert",
     "errorCannotUngroup": "Grupperingen kan ikke ophæves. Markér detaljerækkerne eller -kolonnerne, og gruppér dem, for at oprette en disposition.",
+    "errorCannotUndoChangedByOthers": "Dette trin kan ikke fortrydes eller gentages, fordi en anden har ændret det samme sted siden. Intet blev ændret.",
     "errorCannotUseCommandProtectedSheet": "Kommandoen kan ikke bruges på et beskyttet ark. Fjern beskyttelsen af arket for at bruge den.<br>Du kan blive bedt om at indtaste en adgangskode.",
     "errorChangeArray": "Du kan ikke ændre en del af en matrix.",
     "errorChangeFilteredRange": "Dette ændrer et filtreret område i arket.<br>Fjern autofiltrene for at fuldføre handlingen.",

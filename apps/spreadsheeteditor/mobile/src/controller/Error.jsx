@@ -548,6 +548,10 @@ const ErrorController = inject('storeAppOptions','storeSpreadsheetInfo')(({store
                 config.msg = t('Error.errorPrecedentsNoValidRef');
                 break;
 
+            case Asc.c_oAscError.ID.CannotUndoChangedByOthers:
+                config.msg = t('Error.errorCannotUndoChangedByOthers');
+                break;
+
             case Asc.c_oAscError.ID.CircularReference:
                 config.msg = t('Error.errorCircularReference');
                 break;
