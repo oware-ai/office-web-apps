@@ -373,6 +373,10 @@ const ErrorController = inject('storeAppOptions','storeSpreadsheetInfo')(({store
                 config.msg = _t.errorConnectToServer;
                 break;
 
+            case Asc.c_oAscError.ID.ScriptChangedLocked:
+                config.msg = t('Error.errorScriptChangedLocked');
+                break;
+
             case Asc.c_oAscError.ID.UplImageUrl:
                 config.msg = _t.errorBadImageUrl;
                 break;
@@ -387,6 +391,10 @@ const ErrorController = inject('storeAppOptions','storeSpreadsheetInfo')(({store
 
             case Asc.c_oAscError.ID.SessionToken:
                 config.msg = _t.errorSessionToken;
+                break;
+
+            case Asc.c_oAscError.ID.DamagedParts:
+                config.msg = _t.errorDamagedParts;
                 break;
 
             case Asc.c_oAscError.ID.DataEncrypted:
@@ -542,6 +550,10 @@ const ErrorController = inject('storeAppOptions','storeSpreadsheetInfo')(({store
 
             case Asc.c_oAscError.ID.TracePrecedentsNoValidReference:
                 config.msg = t('Error.errorPrecedentsNoValidRef');
+                break;
+
+            case Asc.c_oAscError.ID.CannotUndoChangedByOthers:
+                config.msg = t('Error.errorCannotUndoChangedByOthers');
                 break;
 
             case Asc.c_oAscError.ID.CircularReference:

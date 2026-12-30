@@ -15,6 +15,7 @@
   "DE.ApplicationController.downloadTextText": "Henter dokument…",
   "DE.ApplicationController.errorAccessDeny": "Du prøver at foretage en handling, som du ikke har rettigheder til.<br>Kontakt din Document Server-administrator.",
   "DE.ApplicationController.errorCopyDisabled": "Af sikkerhedsgrunde kan indholdet af dette dokument ikke kopieres.",
+  "DE.ApplicationController.errorDamagedParts": "Dele af filen er beskadiget og kan ikke læses, så der kan mangle noget her. Hvis du gemmer filen, er det, der mangler, væk for altid.",
   "DE.ApplicationController.errorDefaultMessage": "Fejlkode: %1",
   "DE.ApplicationController.errorEditingDownloadas": "Der opstod en fejl under arbejdet med dokumentet.<br>Brug \"Hent som\" til at gemme en sikkerhedskopi på din computer.",
   "DE.ApplicationController.errorFileNotAssembled": "Filen er åbnet fra en sikkerhedskopi på serveren og er ikke gemt i lageret.<br>Brug \"Gem som\" for at gemme den på et drev.",

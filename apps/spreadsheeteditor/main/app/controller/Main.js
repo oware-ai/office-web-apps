@@ -2118,6 +2118,14 @@ define([
                         config.maxwidth = 600;
                         break;
 
+                    case Asc.c_oAscError.ID.ScriptChangedLocked:
+                        config.msg = this.errorScriptChangedLocked;
+                        break;
+
+                    case Asc.c_oAscError.ID.DamagedParts:
+                        config.msg = this.errorDamagedParts;
+                        break;
+
                     case Asc.c_oAscError.ID.DataEncrypted:
                         config.msg = this.errorDataEncrypted;
                         break;
@@ -2322,6 +2330,10 @@ define([
 
                     case Asc.c_oAscError.ID.LockedCellGoalSeek:
                         config.msg = this.errorLockedCellGoalSeek;
+                        break;
+
+                    case Asc.c_oAscError.ID.CannotUndoChangedByOthers:
+                        config.msg = this.errorCannotUndoChangedByOthers;
                         break;
 
                     case Asc.c_oAscError.ID.CircularReference:
@@ -3970,6 +3982,9 @@ define([
 
             errorLang: 'The interface language is not loaded.<br>Please contact your Document Server administrator.',
             // English until a locale file provides them; a build that skips merging en into the locales leaves them out
+            errorCannotUndoChangedByOthers: 'This step can\'t be undone or redone, because someone else has changed the same place since. Nothing was changed.',
+            errorScriptChangedLocked: 'The script changed something that someone else is working on, so none of its changes were kept.',
+            errorDamagedParts: 'Parts of this file are damaged and can\'t be read, so something may be missing here. If you save the file, what is missing is lost for good.',
             confirmLargePaste: 'You are pasting about %1 cells. This will take at least %2 seconds, and the editor won\'t respond until it\'s done. On slower machines the connection to the server may be lost. For data this large, open the source file itself instead of pasting its contents.<br>Paste anyway?',
             errorPasteSizeLimit: 'This paste is too large. Open the source file itself instead, or paste the data in smaller parts.'
         }

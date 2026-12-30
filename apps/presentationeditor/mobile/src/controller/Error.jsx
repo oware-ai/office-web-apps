@@ -33,6 +33,11 @@
  * SPDX-License-Identifier: AGPL-3.0-only
  */
 
+/*
+ * SPDX-FileCopyrightText: Euro-Office contributors
+ * Modified by Euro-Office contributors, see MODIFICATIONS.txt
+ */
+
 import React, { useEffect } from 'react';
 import { inject } from 'mobx-react';
 import { f7 } from 'framework7-react';
@@ -167,6 +172,10 @@ const ErrorController = inject('storeAppOptions','storePresentationInfo')(({stor
                 config.msg = _t.errorConnectToServer;
                 break;
 
+            case Asc.c_oAscError.ID.ScriptChangedLocked:
+                config.msg = t('Error.errorScriptChangedLocked');
+                break;
+
             case Asc.c_oAscError.ID.UplImageUrl:
                 config.msg = _t.errorBadImageUrl;
                 break;
@@ -181,6 +190,10 @@ const ErrorController = inject('storeAppOptions','storePresentationInfo')(({stor
 
             case Asc.c_oAscError.ID.SessionToken:
                 config.msg = _t.errorSessionToken;
+                break;
+
+            case Asc.c_oAscError.ID.DamagedParts:
+                config.msg = _t.errorDamagedParts;
                 break;
 
             case Asc.c_oAscError.ID.DataEncrypted:

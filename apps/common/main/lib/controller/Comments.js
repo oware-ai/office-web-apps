@@ -32,6 +32,11 @@
  *
  * SPDX-License-Identifier: AGPL-3.0-only
  */
+
+/*
+ * SPDX-FileCopyrightText: Euro-Office contributors
+ * Modified by Euro-Office contributors, see MODIFICATIONS.txt
+ */
 /**
  *  Comments.js
  *
@@ -97,6 +102,7 @@ define([
                     'comment:remove':           _.bind(this.onRemoveComment, this),
                     'comment:resolve':          _.bind(this.onResolveComment, this),
                     'comment:show':             _.bind(this.onShowComment, this),
+                    'comment:action':           _.bind(this.onCommentAction, this),
 
                     // reply handlers
 
@@ -121,6 +127,7 @@ define([
                     'comment:remove':           _.bind(this.onRemoveComment, this),
                     'comment:resolve':          _.bind(this.onResolveComment, this),
                     'comment:show':             _.bind(this.onShowComment, this),
+                    'comment:action':           _.bind(this.onCommentAction, this),
 
                     // reply handlers
 
@@ -151,6 +158,7 @@ define([
                 }, this, area);
             }.bind(this));
             Common.NotificationCenter.on('app:ready', this.onAppReady.bind(this));
+            Common.NotificationCenter.on('uitheme:changed',         _.bind(this.updateCommentActions, this)); // icons depend on the theme
         },
         onLaunch: function () {
             var filter = Common.localStorage.getKeysFilter();
@@ -217,6 +225,7 @@ define([
                 this.api.asc_registerCallback('asc_onDocumentPlaceChanged', _.bind(this.onDocumentPlaceChanged, this));
                 this.api.asc_registerCallback('asc_onDeleteComment', _.bind(this.onDeleteComment, this)); // only for PE, when del or ctrl+x pressed
                 this.api.asc_registerCallback('asc_onChangeCommentLogicalPosition', _.bind(this.onApiChangeCommentLogicalPosition, this)); // change comments position in document
+                this.api.asc_registerCallback('onPluginCommentActions', _.bind(this.onPluginCommentActions, this));
             }
         },
 
@@ -1091,6 +1100,31 @@ define([
         },
 
         // internal
+
+        // actions of plugins
+
+        onPluginCommentActions: function (data) {
+            data.forEach(function (plugin) {
+                Common.UI.CommentActions.setActions(plugin.guid, plugin.items);
+            });
+            this.updateCommentActions();
+        },
+        updateCommentActions: function () {
+            if (!this.view || !this.collection.length) return;
+
+            this.view.saveText();
+            this.updateComments(true, true, true, true);
+
+            var popover = this.popover;
+            if (popover && popover.isVisible()) {
+                popover.saveText();
+                popover.update(true);
+                popover.loadText();
+            }
+        },
+        onCommentAction: function (id, action) {
+            this.api && this.api.onPluginCommentActionClick(action.guid, action.id, id);
+        },
 
         updateComments: function (needRender, disableSort, loadText, isSaveScrollPos) {
             var me = this;

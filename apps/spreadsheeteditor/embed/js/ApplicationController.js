@@ -799,6 +799,10 @@ SSE.ApplicationController = new(function(){
                 message = me.errorEditingDownloadas;
                 break;
 
+            case Asc.c_oAscError.ID.DamagedParts:
+                message = me.errorDamagedParts;
+                break;
+
             case Asc.c_oAscError.ID.CopyDisabled:
                 message= me.errorCopyDisabled;
                 break;
@@ -1011,6 +1015,7 @@ SSE.ApplicationController = new(function(){
 
     return {
         create                  : createController,
+        errorDamagedParts: 'Parts of this file are damaged and can\'t be read, so something may be missing here. If you save the file, what is missing is lost for good.',
         errorDefaultMessage     : 'Error code: %1',
         unknownErrorText        : 'Unknown error.',
         convertationTimeoutText : 'Conversion timeout exceeded.',

@@ -215,7 +215,7 @@
     .user-info {
         display: flex;
         padding-top: 10px;
-        .padding-right(65px);
+        .padding-right(~"calc(65px + 21px * var(--comment-action-buttons, 0))");
     }
 
     .user-info-text {
@@ -407,6 +407,33 @@
 
     .icon-resolve {
         float: left;
+    }
+
+    .btn-comment-action {
+        width: 16px;
+        height: 16px;
+        margin: 1px 0 0 5px;
+        background-color: transparent;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+
+        .rtl & {
+            margin: 1px 5px 0 0;
+        }
+    }
+
+    .comment-action-line {
+        margin-top: 10px;
+    }
+
+    label.comment-action {
+        color: @text-normal-ie;
+        color: @text-normal;
+        border-bottom: @scaled-one-px-value-ie dotted @text-normal-ie;
+        border-bottom: @scaled-one-px-value dotted @text-normal;
+        height: 16px;
+        cursor: pointer;
     }
 
     .btn-edit-common {

@@ -15,6 +15,7 @@
   "SSE.ApplicationController.downloadTextText": "Henter regneark…",
   "SSE.ApplicationController.errorAccessDeny": "Du prøver at foretage en handling, som du ikke har rettigheder til.<br>Kontakt din Document Server-administrator.",
   "SSE.ApplicationController.errorCopyDisabled": "Af sikkerhedsgrunde kan indholdet af dette dokument ikke kopieres.",
+  "SSE.ApplicationController.errorDamagedParts": "Dele af filen er beskadiget og kan ikke læses, så der kan mangle noget her. Hvis du gemmer filen, er det, der mangler, væk for altid.",
   "SSE.ApplicationController.errorDefaultMessage": "Fejlkode: %1",
   "SSE.ApplicationController.errorEditingDownloadas": "Der opstod en fejl under arbejdet med dokumentet.<br>Brug \"Hent som\" til at gemme en sikkerhedskopi af filen på et drev.",
   "SSE.ApplicationController.errorFileNotAssembled": "Filen er åbnet fra en sikkerhedskopi på serveren og er ikke gemt i lageret.<br>Brug \"Gem som\" for at gemme den på et drev.",
