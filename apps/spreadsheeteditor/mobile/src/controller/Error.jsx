@@ -389,6 +389,10 @@ const ErrorController = inject('storeAppOptions','storeSpreadsheetInfo')(({store
                 config.msg = _t.errorSessionToken;
                 break;
 
+            case Asc.c_oAscError.ID.DamagedParts:
+                config.msg = _t.errorDamagedParts;
+                break;
+
             case Asc.c_oAscError.ID.DataEncrypted:
                 config.msg = _t.errorDataEncrypted;
                 break;

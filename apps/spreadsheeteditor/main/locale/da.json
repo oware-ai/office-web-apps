@@ -1364,6 +1364,7 @@
   "SSE.Controllers.Main.errorCountArgExceed": "Der er en fejl i formlen.<br>Der er angivet for mange argumenter.",
   "SSE.Controllers.Main.errorCreateDefName": "De eksisterende navngivne områder kan ikke redigeres, og nye kan ikke oprettes<br>i øjeblikket, fordi nogle af dem redigeres.",
   "SSE.Controllers.Main.errorCreateRange": "De områder, der findes i forvejen, kan ikke redigeres, og der kan ikke oprettes nye<br>lige nu, fordi nogen af dem er ved at blive redigeret.",
+  "SSE.Controllers.Main.errorDamagedParts": "Dele af filen er beskadiget og kan ikke læses, så der kan mangle noget her. Hvis du gemmer filen, er det, der mangler, væk for altid.",
   "SSE.Controllers.Main.errorDatabaseConnection": "Ekstern fejl.<br>Fejl i databaseforbindelsen. Kontakt support, hvis fejlen fortsætter.",
   "SSE.Controllers.Main.errorDataEncrypted": "Krypterede ændringer er blevet modtaget, men de kan ikke dekrypteres.",
   "SSE.Controllers.Main.errorDataRange": "Forkert dataområde.",

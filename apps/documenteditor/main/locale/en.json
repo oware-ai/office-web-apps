@@ -1332,6 +1332,7 @@
   "DE.Controllers.Main.errorCompare": "The Compare Documents feature is not available while co-editing. ",
   "DE.Controllers.Main.errorConnectToServer": "The document could not be saved. Please check connection settings or contact your administrator.<br>When you click the 'OK' button, you will be prompted to download the document.",
   "DE.Controllers.Main.errorCopyDisabled": "For security reasons, the contents of this document cannot be copied.",
+  "DE.Controllers.Main.errorDamagedParts": "Parts of this file are damaged and can't be read, so something may be missing here. If you save the file, what is missing is lost for good.",
   "DE.Controllers.Main.errorDatabaseConnection": "External error.<br>Database connection error. Please contact support in case the error persists.",
   "DE.Controllers.Main.errorDataEncrypted": "Encrypted changes have been received, they cannot be deciphered.",
   "DE.Controllers.Main.errorDataRange": "Incorrect data range.",

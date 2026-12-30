@@ -15,6 +15,7 @@
   "PE.ApplicationController.downloadTextText": "Henter præsentation…",
   "PE.ApplicationController.errorAccessDeny": "Du prøver at foretage en handling, som du ikke har rettigheder til.<br>Kontakt din Document Server-administrator.",
   "PE.ApplicationController.errorCopyDisabled": "Af sikkerhedsgrunde kan indholdet af dette dokument ikke kopieres.",
+  "PE.ApplicationController.errorDamagedParts": "Dele af filen er beskadiget og kan ikke læses, så der kan mangle noget her. Hvis du gemmer filen, er det, der mangler, væk for altid.",
   "PE.ApplicationController.errorDefaultMessage": "Fejlkode: %1",
   "PE.ApplicationController.errorEditingDownloadas": "Der opstod en fejl under arbejdet med dokumentet.<br>Brug \"Hent som\" til at gemme en sikkerhedskopi af filen på et drev.",
   "PE.ApplicationController.errorFileNotAssembled": "Filen er åbnet fra en sikkerhedskopi på serveren og er ikke gemt i lageret.<br>Brug \"Gem som\" for at gemme den på et drev.",

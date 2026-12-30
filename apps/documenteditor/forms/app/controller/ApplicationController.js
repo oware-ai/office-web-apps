@@ -336,6 +336,10 @@ define([
                     config.msg = this.errorBadImageUrl;
                     break;
 
+                case Asc.c_oAscError.ID.DamagedParts:
+                    config.msg = this.errorDamagedParts;
+                    break;
+
                 case Asc.c_oAscError.ID.DataEncrypted:
                     config.msg = this.errorDataEncrypted;
                     break;
@@ -2438,6 +2442,7 @@ define([
         errorSessionIdle: 'The document has not been edited for quite a long time. Please reload the page.',
         errorSessionToken: 'The connection to the server has been interrupted. Please reload the page.',
         errorBadImageUrl: 'Image url is incorrect',
+        errorDamagedParts: 'Parts of this file are damaged and can\'t be read, so something may be missing here. If you save the file, what is missing is lost for good.',
         errorDataEncrypted: 'Encrypted changes have been received, they cannot be deciphered.',
         saveErrorText: 'An error has occurred while saving the file',
         saveErrorTextDesktop: 'This file cannot be saved or created.<br>Possible reasons are: <br>1. The file is read-only. <br>2. The file is being edited by other users. <br>3. The disk is full or corrupted.',

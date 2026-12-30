@@ -203,6 +203,7 @@
     "errorCopyDisabled": "Af sikkerhedsgrunde kan indholdet i dette dokument ikke kopieres.",
     "errorFileNotAssembled": "Filen er åbnet fra en sikkerhedskopi på serveren og er ikke gemt i lageret.<br>Brug \"Gem som\" for at gemme den på et drev.",
     "errorForcedViewMode": "Filen er åbnet i visningstilstand.<br>Enten er filen låst for redigering, eller også tillader dine rettigheder det ikke.",
+    "errorDamagedParts": "Dele af filen er beskadiget og kan ikke læses, så der kan mangle noget her. Hvis du gemmer filen, er det, der mangler, væk for altid.",
     "errorDatabaseConnection": "Ekstern fejl.<br>Fejl i databaseforbindelsen. Kontakt support.",
     "errorDataEncrypted": "Krypterede ændringer er blevet modtaget, men de kan ikke dekrypteres.",
     "errorDataRange": "Forkert dataområde.",

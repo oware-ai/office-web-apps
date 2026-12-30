@@ -1225,6 +1225,7 @@
   "PE.Controllers.Main.errorComboSeries": "For at lave et kombinationsdiagram skal du markere mindst to dataserier.",
   "PE.Controllers.Main.errorConnectToServer": "Dokumentet kunne ikke gemmes. Tjek forbindelsesindstillingerne, eller kontakt din administrator.<br>Når du klikker på 'OK', bliver du bedt om at hente dokumentet.",
   "PE.Controllers.Main.errorCopyDisabled": "Af sikkerhedsgrunde kan indholdet af dette dokument ikke kopieres.",
+  "PE.Controllers.Main.errorDamagedParts": "Dele af filen er beskadiget og kan ikke læses, så der kan mangle noget her. Hvis du gemmer filen, er det, der mangler, væk for altid.",
   "PE.Controllers.Main.errorDatabaseConnection": "Ekstern fejl.<br>Fejl i databaseforbindelsen. Kontakt support, hvis fejlen fortsætter.",
   "PE.Controllers.Main.errorDataEncrypted": "Krypterede ændringer er blevet modtaget, men de kan ikke dekrypteres.",
   "PE.Controllers.Main.errorDataRange": "Forkert dataområde.",

@@ -1176,6 +1176,7 @@
   "DE.Controllers.Main.errorCompare": "Sammenlign Dokumenter-funktionen er ikke tilgængelig i co-redigeringstilstand. ",
   "DE.Controllers.Main.errorConnectToServer": "Dokumentet kunne ikke gemmes. Tjek forbindelsesindstillingerne, eller kontakt din administrator.<br>Når du klikker på 'OK', bliver du bedt om at hente dokumentet.",
   "DE.Controllers.Main.errorCopyDisabled": "Af sikkerhedsgrunde kan indholdet af dette dokument ikke kopieres.",
+  "DE.Controllers.Main.errorDamagedParts": "Dele af filen er beskadiget og kan ikke læses, så der kan mangle noget her. Hvis du gemmer filen, er det, der mangler, væk for altid.",
   "DE.Controllers.Main.errorDatabaseConnection": "Ekstern fejl.<br>Fejl i databaseforbindelsen. Kontakt support, hvis fejlen fortsætter.",
   "DE.Controllers.Main.errorDataEncrypted": "Krypterede ændringer er blevet modtaget, men de kan ikke dekrypteres.",
   "DE.Controllers.Main.errorDataRange": "Forkert dataområde.",

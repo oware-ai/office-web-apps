@@ -283,6 +283,7 @@
     "errorCountArg": "En fejl i formlen.<br>Ugyldigt antal argumenter.",
     "errorCountArgExceed": "En fejl i formlen.<br>Maksimalt antal argumenter er overskredet.",
     "errorCreateDefName": "De eksisterende navngivne områder kan ikke redigeres, og nye kan ikke oprettes<br>i øjeblikket, fordi nogle af dem redigeres.",
+    "errorDamagedParts": "Dele af filen er beskadiget og kan ikke læses, så der kan mangle noget her. Hvis du gemmer filen, er det, der mangler, væk for altid.",
     "errorDatabaseConnection": "Ekstern fejl.<br>Fejl i databaseforbindelsen. Kontakt support.",
     "errorDataEncrypted": "Krypterede ændringer er blevet modtaget, men de kan ikke dekrypteres.",
     "errorDataRange": "Forkert dataområde.",

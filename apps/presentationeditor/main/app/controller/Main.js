@@ -1799,6 +1799,10 @@ define([
                         config.maxwidth = 600;
                         break;
 
+                    case Asc.c_oAscError.ID.DamagedParts:
+                        config.msg = this.errorDamagedParts;
+                        break;
+
                     case Asc.c_oAscError.ID.DataEncrypted:
                         config.msg = this.errorDataEncrypted;
                         break;
@@ -3139,7 +3143,9 @@ define([
             },
 
             // Translation
-            errorLang: 'The interface language is not loaded.<br>Please contact your Document Server administrator.'
+            errorLang: 'The interface language is not loaded.<br>Please contact your Document Server administrator.',
+            // English until a locale file provides it; a build that skips merging en into the locales leaves it out
+            errorDamagedParts: 'Parts of this file are damaged and can\'t be read, so something may be missing here. If you save the file, what is missing is lost for good.'
         }
     })(), PE.Controllers.Main || {}))
 });

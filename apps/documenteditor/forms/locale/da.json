@@ -99,6 +99,7 @@
   "DE.Controllers.ApplicationController.errorConnectToServer": "Dokumentet kunne ikke gemmes. Tjek forbindelsesindstillingerne, eller kontakt din administrator.<br>Når du klikker på 'OK', bliver du bedt om at hente dokumentet.",
   "DE.Controllers.ApplicationController.errorCopyDisabled": "Af sikkerhedsgrunde kan indholdet af dette dokument ikke kopieres.",
   "DE.Controllers.ApplicationController.errorDataEncrypted": "Krypterede ændringer er blevet modtaget, men de kan ikke dekrypteres.",
+  "DE.Controllers.ApplicationController.errorDamagedParts": "Dele af filen er beskadiget og kan ikke læses, så der kan mangle noget her. Hvis du gemmer filen, er det, der mangler, væk for altid.",
   "DE.Controllers.ApplicationController.errorDefaultMessage": "Fejlkode: %1",
   "DE.Controllers.ApplicationController.errorEditingDownloadas": "Der opstod en fejl under arbejdet med dokumentet.<br>Brug \"Hent som\" til at gemme en sikkerhedskopi på din computer.",
   "DE.Controllers.ApplicationController.errorEditingSaveas": "Der opstod en fejl under arbejdet med dokumentet.<br>Brug \"Gem som\" til at gemme en sikkerhedskopi på din computers harddisk.",

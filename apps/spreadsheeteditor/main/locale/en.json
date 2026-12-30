@@ -1551,6 +1551,7 @@
   "SSE.Controllers.Main.errorCountArgExceed": "An error in the entered formula.<br>Number of arguments is exceeded.",
   "SSE.Controllers.Main.errorCreateDefName": "The existing named ranges cannot be edited and the new ones cannot be created<br>at the moment as some of them are being edited.",
   "SSE.Controllers.Main.errorCreateRange": "The existing ranges cannot be edited and the new ones cannot be created<br>at the moment as some of them are being edited.",
+  "SSE.Controllers.Main.errorDamagedParts": "Parts of this file are damaged and can't be read, so something may be missing here. If you save the file, what is missing is lost for good.",
   "SSE.Controllers.Main.errorDatabaseConnection": "External error.<br>Database connection error. Please contact support in case the error persists.",
   "SSE.Controllers.Main.errorDataEncrypted": "Encrypted changes have been received, they cannot be deciphered.",
   "SSE.Controllers.Main.errorDataRange": "Incorrect data range.",

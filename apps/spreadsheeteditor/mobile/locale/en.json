@@ -283,6 +283,7 @@
     "errorCountArg": "An error in the formula.<br>Invalid number of arguments.",
     "errorCountArgExceed": "An error in the formula.<br>Maximum number of arguments exceeded.",
     "errorCreateDefName": "The existing named ranges cannot be edited and the new ones cannot be created<br>at the moment as some of them are being edited.",
+    "errorDamagedParts": "Parts of this file are damaged and can't be read, so something may be missing here. If you save the file, what is missing is lost for good.",
     "errorDatabaseConnection": "External error.<br>Database connection error. Please, contact support.",
     "errorDataEncrypted": "Encrypted changes have been received, they cannot be deciphered.",
     "errorDataRange": "Incorrect data range.",
