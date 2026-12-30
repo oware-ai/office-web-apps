@@ -1248,6 +1248,7 @@
   "PE.Controllers.Main.errorKeyExpire": "Nøgledeskriptoren er udløbet",
   "PE.Controllers.Main.errorLoadingFont": "Skrifttyper er ikke indlæst.<br>Kontakt din Document Server-administrator.",
   "PE.Controllers.Main.errorSaveWatermark": "Filen indeholder et vandmærke, der henter sit billede fra et andet domæne.<br>For at det bliver synligt i PDF'en skal billedet hentes fra samme domæne som dokumentet — eller overføres fra din computer.",
+  "PE.Controllers.Main.errorScriptChangedLocked": "Scriptet ændrede noget, som en anden arbejder i, så ingen af dets ændringer blev bevaret.",
   "PE.Controllers.Main.errorServerVersion": "Programmet er opdateret. Siden genindlæses, så ændringerne træder i kraft.",
   "PE.Controllers.Main.errorSessionAbsolute": "Sessionen for dokumentredigering er udløbet. Genindlæs siden.",
   "PE.Controllers.Main.errorSessionIdle": "Dokumentet er ikke blevet redigeret i et stykke tid. Genindlæs siden.",

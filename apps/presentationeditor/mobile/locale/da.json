@@ -223,6 +223,7 @@
     "errorKeyExpire": "Nøgledeskriptoren er udløbet",
     "errorLoadingFont": "Skrifttyper er ikke indlæst.<br>Kontakt din Document Server-administrator.",
     "errorSaveWatermark": "Filen indeholder et vandmærke, der henviser til et andet domæne.<br>For at det kan vises i PDF, skal du ændre vandmærket, så det henviser til samme domæne som dokumentet, eller overføre det fra din computer.",
+    "errorScriptChangedLocked": "Scriptet ændrede noget, som en anden arbejder i, så ingen af dets ændringer blev bevaret.",
     "errorSessionAbsolute": "Redigeringssessionen er udløbet. Genindlæs siden.",
     "errorSessionIdle": "Dokumentet har ikke været redigeret i lang tid. Genindlæs siden.",
     "errorSessionToken": "Forbindelsen til serveren er afbrudt. Genindlæs siden.",

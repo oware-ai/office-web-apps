@@ -1434,6 +1434,7 @@
   "SSE.Controllers.Main.errorPrintMaxPagesCount": "Det er desværre ikke muligt at printe mere end 1500 sider på en gang i den nuværende program version.<br>Denne begrænsning fjernes i de kommen opdateringer.",
   "SSE.Controllers.Main.errorProtectedRange": "Dette område må ikke redigeres.",
   "SSE.Controllers.Main.errorSaveWatermark": "Filen indeholder et vandmærke, der henter sit billede fra et andet domæne.<br>For at det bliver synligt i PDF'en skal billedet hentes fra samme domæne som dokumentet — eller overføres fra din computer.",
+  "SSE.Controllers.Main.errorScriptChangedLocked": "Scriptet ændrede noget, som en anden arbejder i, så ingen af dets ændringer blev bevaret.",
   "SSE.Controllers.Main.errorServerVersion": "Programmet er opdateret. Siden genindlæses, så ændringerne træder i kraft.",
   "SSE.Controllers.Main.errorSessionAbsolute": "Sessionen for dokumentredigering er udløbet. Genindlæs siden.",
   "SSE.Controllers.Main.errorSessionIdle": "Dokumentet er ikke blevet redigeret i et stykke tid. Genindlæs siden.",

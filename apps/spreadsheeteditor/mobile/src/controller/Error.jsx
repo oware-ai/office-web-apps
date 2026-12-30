@@ -373,6 +373,10 @@ const ErrorController = inject('storeAppOptions','storeSpreadsheetInfo')(({store
                 config.msg = _t.errorConnectToServer;
                 break;
 
+            case Asc.c_oAscError.ID.ScriptChangedLocked:
+                config.msg = t('Error.errorScriptChangedLocked');
+                break;
+
             case Asc.c_oAscError.ID.UplImageUrl:
                 config.msg = _t.errorBadImageUrl;
                 break;

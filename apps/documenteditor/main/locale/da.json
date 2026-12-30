@@ -1205,6 +1205,7 @@
   "DE.Controllers.Main.errorNoTOC": "Der er ingen indholdsfortegnelse at opdatere. Du kan indsætte en fra fanen \"Referencer\".",
   "DE.Controllers.Main.errorPasswordIsNotCorrect": "Adgangskoden er forkert.<br>Kontrollér, at CAPS LOCK er slået fra, og at du bruger store og små bogstaver rigtigt.",
   "DE.Controllers.Main.errorSaveWatermark": "Filen indeholder et vandmærke, der henter sit billede fra et andet domæne.<br>For at det bliver synligt i PDF'en skal billedet hentes fra samme domæne som dokumentet — eller overføres fra din computer.",
+  "DE.Controllers.Main.errorScriptChangedLocked": "Scriptet ændrede noget, som en anden arbejder i, så ingen af dets ændringer blev bevaret.",
   "DE.Controllers.Main.errorServerVersion": "Programmet er opdateret. Siden genindlæses, så ændringerne træder i kraft.",
   "DE.Controllers.Main.errorSessionAbsolute": "Sessionen for dokumentredigering er udløbet. Genindlæs siden.",
   "DE.Controllers.Main.errorSessionIdle": "Dokumentet er ikke blevet redigeret i et stykke tid. Genindlæs siden.",
